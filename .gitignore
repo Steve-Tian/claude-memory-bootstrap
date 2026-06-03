@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local notes (use the patterns this skill itself teaches!)
+CLAUDE.local.md
+*.local.md
